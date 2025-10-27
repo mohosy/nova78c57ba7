@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nova</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Nova</h1>
+    <p>Seed-expansion puzzle: grow stars to fill the grid with minimum collisions.</p>
+
+    <section class="controls">
+      <label>Grid size
+        <input id="size" type="number" min="8" max="30" value="16" />
+      </label>
+      <label>Seeds
+        <input id="seeds" type="number" min="2" max="12" value="5" />
+      </label>
+      <button id="new">new board</button>
+      <button id="step">step growth</button>
+      <button id="auto">auto run</button>
+      <button id="stop">stop</button>
+    </section>
+
+    <canvas id="board" width="900" height="540"></canvas>
+    <p id="stats">Ready.</p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
